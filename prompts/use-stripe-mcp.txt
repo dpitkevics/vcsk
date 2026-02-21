@@ -1,0 +1,11 @@
+I need to work with Stripe payments. Please use the Stripe MCP server to:
+
+[CHOOSE ONE OR MORE]
+- Create a payment link for $[AMOUNT]
+- Check the status of subscription [SUBSCRIPTION_ID]
+- List recent failed payments
+- Create a new product called "[PRODUCT_NAME]" with price $[AMOUNT]/month
+- Show me all active subscriptions
+
+If you need authentication, I'll connect when prompted.
+

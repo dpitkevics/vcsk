@@ -1,0 +1,14 @@
+I want to improve this page/component: [DESCRIBE WHAT]
+
+Current issues:
+- [DESCRIBE WHAT'S WRONG OR COULD BE BETTER]
+
+Please:
+1. Review the current implementation
+2. Suggest 2-3 specific improvements using our design system
+3. Ask me which improvements I want before making changes
+
+Use our existing UI components and design tokens.
+Ensure mobile responsiveness.
+Add smooth animations where appropriate.
+

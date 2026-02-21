@@ -1,0 +1,55 @@
+name: vibe-coding-starter-kit
+services:
+  - name: web
+    github:
+      repo: dpitkevics/vibecodingstarterkit-web
+      branch: main
+      deploy_on_push: true
+    build_command: npm run build
+    run_command: npm start
+    http_port: 3000
+    instance_count: 1
+    instance_size_slug: basic-xxs
+    envs:
+      # Core App - Update with your actual URL after deployment
+      - key: NEXT_PUBLIC_APP_URL
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_APP_URL}
+      
+      # Stripe (Required for payments)
+      - key: STRIPE_SECRET_KEY
+        scope: RUN_TIME
+        value: ${STRIPE_SECRET_KEY}
+      - key: NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY}
+      - key: NEXT_PUBLIC_STRIPE_PRICE_ID
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_STRIPE_PRICE_ID}
+      - key: STRIPE_WEBHOOK_SECRET
+        scope: RUN_TIME
+        value: ${STRIPE_WEBHOOK_SECRET}
+      
+      # Email (Resend)
+      - key: RESEND_API_KEY
+        scope: RUN_TIME
+        value: ${RESEND_API_KEY}
+      - key: CONTACT_EMAIL
+        scope: RUN_TIME
+        value: ${CONTACT_EMAIL}
+      
+      # Google Analytics (Optional)
+      - key: NEXT_PUBLIC_GA_ID
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_GA_ID}
+      
+      # Supabase (Optional - only if using)
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_SUPABASE_URL}
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        scope: RUN_AND_BUILD_TIME
+        value: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        scope: RUN_TIME
+        value: ${SUPABASE_SERVICE_ROLE_KEY}

@@ -1,0 +1,12 @@
+I'm seeing this error: [PASTE THE ERROR MESSAGE]
+
+The file with the problem is: [FILENAME]
+
+Please:
+1. DON'T just give me a code snippet to copy
+2. First, explain WHY this error is happening in plain English
+3. Then explain what we need to change and why
+4. Finally, apply the fix safely
+
+Make sure the fix doesn't break anything else.
+

@@ -1,0 +1,9 @@
+I don't understand this code: [PASTE CODE OR FILENAME]
+
+Please explain:
+1. What this code does (in simple terms)
+2. Why it's written this way
+3. How it connects to other parts of the app
+
+Use analogies if helpful. Avoid technical jargon.
+

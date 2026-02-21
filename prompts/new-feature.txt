@@ -1,0 +1,14 @@
+I want to add a new feature: [DESCRIBE WHAT YOU WANT]
+
+Before writing any code:
+1. Analyze which existing components and patterns can be reused
+2. Check if this affects any existing functionality
+3. Follow the Senior Dev persona - ask me clarifying questions first
+
+Please ask me 3 clarifying questions about:
+- The specific user flow
+- Edge cases (what happens if something goes wrong)
+- Any business rules I haven't mentioned
+
+Only after I answer, create an implementation plan.
+

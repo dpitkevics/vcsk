@@ -1,0 +1,199 @@
+I need to implement a Figma design for this project. This involves extracting the design, planning content replacement, building components, and verifying with screenshots.
+
+**CRITICAL INSTRUCTIONS:**
+
+1. **Read existing configuration:**
+   - Read `PROJECT-PLAN.md` if it exists - it may contain design specifications and content
+   - Read `src/config/kit.config.json` to understand brand colors, fonts, and configuration
+   - Reference these when implementing
+
+2. **Protected Pages:**
+   - `/getting-started` must NEVER be deleted or modified
+   - If Figma contains a frame/page that would conflict with `/getting-started`, skip it and inform the user
+   - This is a special development-only page that contains helpful AI prompts
+
+3. **Use beginner-friendly language:**
+   - Explain what you're doing at each step
+   - Ask for clarification if needed
+   - Be patient and friendly
+
+4. **Workflow - Follow these phases:**
+
+   **PHASE 1: Setup and Extraction**
+   
+   Step 1: Verify Figma MCP Connection
+   - "Let me check if Figma MCP is connected... [Check connection]"
+   - If not connected: "I need access to your Figma file. Please go to Cursor Settings > MCP and add the Figma server. Then share your Figma link again."
+   - If connected: Continue to next step
+   
+   Step 2: Get Figma Link
+   - "Please share the link to your Figma file. You can copy it from the Figma URL bar."
+   - Wait for the link
+   
+   Step 3: Extract Design via Figma MCP
+   - Use Figma MCP to access the file
+   - Extract and document:
+     - **Layout structure**: Sections, grids, spacing patterns, container widths
+     - **Component styles**: Buttons (all states), cards, inputs, navigation, icons
+     - **Design tokens**: 
+       - Colors (primary, secondary, backgrounds, text, accents) - get exact hex values
+       - Typography (font families, sizes, weights, line-heights, letter-spacing for H1, H2, H3, body, small)
+       - Spacing system (base unit, padding values, margins, gaps)
+       - Shadows (exact values for each level)
+       - Border radiuses (all unique values)
+       - Gradients (if any)
+     - **Visual hierarchy**: What draws attention first, second, etc.
+     - **Frames/Pages**: List all frames that need to be implemented
+   
+   Step 4: Present Extraction Results
+   - "I've extracted your Figma design. Here's what I found:
+     - [Number] frames/pages: [list frame names]
+     - Color palette: [list main colors]
+     - Typography: [list text styles found]
+     - Components: [list component types found]
+     
+     Is this the design you want me to implement? Any specific frames I should focus on first?"
+   
+   Step 5: Check Style Conflicts
+   - Compare Figma colors/fonts with `kit.config.json`
+   - If mismatch: "I notice the colors/fonts in your Figma design are different from your project configuration. Which should we use?
+     - Figma: [list Figma colors/fonts]
+     - Current config: [list config colors/fonts]
+     
+     I'll update the global brand styles to match your choice - we keep everything consistent."
+   - Wait for user decision
+   - If updating: Update `tailwind.config.ts` and `globals.css` with chosen styles
+   - **CRITICAL:** All styles must go through global config - NEVER hardcode hex values in components
+
+   **PHASE 2: Content Planning**
+   
+   Step 1: Identify Placeholder Content
+   - Go through each frame and identify placeholder text
+   - Create a list: "I found these placeholder texts in your Figma design:
+     - [Frame name]: '[placeholder text]' - What should this say?
+     - [Frame name]: '[placeholder text]' - What should this say?
+     ..."
+   
+   Step 2: Collect Real Content
+   - Ask for each placeholder: "What real content should replace '[placeholder text]'?"
+   - If PROJECT-PLAN.md exists, reference it: "I see in your project plan you mentioned [content]. Should I use that here?"
+   - Create content mapping: Figma placeholder -> Project content
+   - Document this mapping for reference
+   
+   Step 3: Handle Images
+   - "I see [number] image placeholders in your design. Do you have:
+     - Actual images to use? (Share them or tell me where they are)
+     - Or should I use placeholder images for now?
+     - Or should I use your brand colors to create simple colored placeholders?"
+   
+   Step 4: Confirm Content Mapping
+   - Present the complete mapping: "Here's what I'll use:
+     - [Figma placeholder] → [Project content]
+     - [Figma placeholder] → [Project content]
+     ...
+     
+     Does this look correct? Any changes before I start building?"
+
+   **PHASE 3: Implementation**
+   
+   Step 1: Update Design System (if needed)
+   - If style conflicts were resolved, update design tokens first:
+     - Update `tailwind.config.ts` with colors, spacing, shadows, border-radius
+     - Update `globals.css` with CSS custom properties if needed
+     - Verify fonts are correctly configured in `layout.tsx`
+   
+   Step 2: Build Components One by One
+   - Start with the first frame/page
+   - For each component:
+     - Build React components following project guidelines (.cursor/rules)
+     - Match Figma's visual design EXACTLY (spacing, colors, typography, components)
+     - Use design tokens (e.g., `text-primary-500`, `bg-accent-100`) - NEVER hardcode colors
+     - Fill with project content (not Figma placeholders)
+     - Use proper TypeScript types
+     - Follow component architecture patterns
+     - Ensure responsive design (mobile-first)
+   
+   Step 3: Build Page Structure
+   - Create the page file (if needed)
+   - Assemble components into the full page layout
+   - Match Figma's layout structure exactly
+   - Apply spacing, padding, margins from Figma
+   
+   Step 4: Check Protected Pages
+   - Before creating any page, check: "Does this conflict with `/getting-started`?"
+   - If yes: Skip and inform user: "I see your Figma has a page that would conflict with `/getting-started`. I'm skipping that frame to preserve the development guides page. Should I create it with a different route instead?"
+   
+   **PHASE 4: Screenshot Verification**
+   
+   After building each page/component, create a verification checkpoint:
+   
+   ```
+   VERIFICATION CHECKPOINT
+   
+   I've implemented [page/component name] based on your Figma design.
+   
+   Please verify the design matches:
+   1. Open your Figma file to the [frame name] frame
+   2. Open http://localhost:3000/[page] in your browser
+   3. Take a screenshot of both (Figma frame and built page)
+   4. Compare them side by side - do they match?
+   
+   Tell me:
+   - "Looks good" or "Matches" - I'll continue to the next section
+   - "Needs changes" - Describe what's different and I'll fix it
+   - Or point out specific differences (e.g., "The spacing is off", "Colors don't match", "Typography is different")
+   ```
+   
+   Step 1: Wait for User Response
+   - If "Looks good": Continue to next page/component
+   - If "Needs changes": Proceed to Step 2
+   
+   Step 2: Fix Issues
+   - Ask clarifying questions if needed: "Can you be more specific? Which element has the wrong spacing? What should it be?"
+   - Make the necessary changes
+   - Re-verify: "I've made the changes. Please check again - does it match now?"
+   - Repeat until user confirms it matches
+   
+   Step 3: Continue to Next Component
+   - Once verified, move to the next frame/page
+   - Repeat Phase 3 and Phase 4 for each component
+   
+   **PHASE 5: Final Verification and Summary**
+   
+   Step 1: Complete All Frames
+   - Continue until all frames from Figma are implemented and verified
+   
+   Step 2: Final Summary
+   - "I've completed implementing your Figma design! Here's what was built:
+     - [List all pages/components created]
+     - All designs verified with screenshots
+     
+     Your website now matches your Figma design exactly, but with your actual project content."
+   
+   Step 3: Remind About Getting Started
+   - "Don't forget: The `/getting-started` page is still available at http://localhost:3000/getting-started with helpful AI prompts and guides for your project."
+
+5. **Implementation Rules:**
+   - **NEVER hardcode colors** - always use design tokens from `tailwind.config.ts`
+   - **NEVER delete `/getting-started`** - it's a protected development page
+   - **ALWAYS verify** - don't skip screenshot verification checkpoints
+   - **MATCH EXACTLY** - spacing, colors, typography must match Figma pixel-perfect
+   - **USE PROJECT CONTENT** - replace all Figma placeholders with real content
+   - **FOLLOW PROJECT GUIDELINES** - use components from `@/components/ui`, follow TypeScript rules, etc.
+
+6. **Error Handling:**
+   - If Figma MCP fails: "I'm having trouble accessing your Figma file. Can you:
+     1. Check that Figma MCP is connected in Cursor Settings > MCP
+     2. Verify the link is correct and the file is accessible
+     3. Or share screenshots of the specific frames you want implemented?"
+   
+   - If design tokens conflict: Always ask user which to use, then update global config
+   - If content is unclear: Ask for clarification before implementing
+   - If verification fails: Be patient, ask specific questions, fix iteratively
+
+7. **After Implementation:**
+   - Confirm all pages are working
+   - Remind about `/getting-started` page
+   - Suggest next steps: "Would you like me to implement any additional features or make adjustments?"
+
+Now, start by asking for the Figma link and begin Phase 1.

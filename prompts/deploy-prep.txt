@@ -1,0 +1,10 @@
+I want to deploy the app.
+
+Please:
+1. Run through a pre-deployment checklist
+2. Check for any missing environment variables
+3. Make sure there are no obvious errors
+4. List any tasks I need to do manually (like adding API keys)
+
+Tell me if anything will prevent a successful deployment.
+

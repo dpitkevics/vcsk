@@ -1,0 +1,11 @@
+I have a Figma design I want to implement: [PASTE FIGMA LINK HERE]
+
+Please:
+1. Fetch the design from Figma using the Figma MCP server
+2. Extract the colors, spacing, typography, and component structure
+3. Create a React component that matches the design exactly
+4. Use the design tokens (colors, spacing) from the Figma file
+5. Make it responsive and accessible
+
+If you need authentication, I'll connect when prompted.
+

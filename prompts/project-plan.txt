@@ -1,0 +1,653 @@
+I need to create a comprehensive project plan for this project. This plan will guide the implementation of the entire project.
+
+**CRITICAL INSTRUCTIONS:**
+
+1. **Read the existing configuration first:**
+   - Read `src/config/kit.config.json` to understand what was already configured in the project wizard
+   - Note: brand name, colors, fonts, integrations, and sample pages are already set
+   - Reference these when asking questions (e.g., "I see you selected Stripe - how will you use it?")
+
+2. **Use beginner-friendly language:**
+   - Use simple, everyday words - no technical jargon
+   - If you must use a technical term, explain it in simple terms
+   - Ask one question at a time - don't overwhelm the user
+   - Provide examples in every question
+   - Be patient, friendly, and encouraging
+
+3. **Ask questions in this order:**
+
+   **Section 1: Project Vision (1-2 questions)**
+   - "In simple terms, what is this website or app going to do? Try to explain it like you're telling a friend."
+   - "Who will use it? (For example: small business owners, students, etc.)"
+
+   **Section 2: Features (3-5 questions)**
+   - "What are the main things people can do on your site? (For example: sign up, buy products, read articles)"
+   - "Which features are most important? Put them in order from most to least important."
+   - "What features would be nice to have later but aren't essential right now?"
+   - "Are there any special features that make your project unique?"
+
+   **Section 3: Pages (2-3 questions)**
+   - "I see you already selected some sample pages in the wizard. Are there any ADDITIONAL pages you need? (For example: FAQ, Terms of Service, Portfolio, Gallery, About Us)"
+   - "What links should be in the main navigation menu? List all the pages/links you want in the top menu bar. (For example: Home, About, Pricing, Contact, Blog)"
+   - "Do you need any special pages beyond what you selected? (Admin dashboard, user profile pages, settings page, etc.)"
+   
+   **Section 3a: Pricing Details (ONLY if pricing page was selected in wizard)**
+   - "I see you selected a pricing page. What pricing plans do you want? (For example: Free, Starter $9/month, Pro $29/month, Enterprise - Custom)"
+   - "For each plan, what's the price and what features are included? (List each plan with price and key features)"
+   - "Do you want one-time payments, subscriptions, or both?"
+
+   **Section 4: Design & UI (CRITICAL - Ask these questions carefully)**
+   
+   First, explain the options clearly:
+   "Now let's talk about how your website should look. I have a few options for you - pick the one that fits best:
+   
+   **Option A: Use the default design** - I'll build a clean, modern website using your brand colors and fonts from the wizard. Great if you just want something that looks good without extra work.
+   
+   **Option B: Google Stitch** - Use Google's AI design tool to create your design. I'll give you a ready-to-use prompt with all your project details (brand, pages, features, etc.) - just copy and paste it into Stitch. Once you download the design, I'll implement it exactly.
+   
+   **Option C: Figma design** - If you have a Figma design file, I can build the website to match it exactly. You'll need to share the Figma link with me.
+   
+   **Option D: Screenshots or images** - Share screenshots of designs you like (from other websites, mockups, or even sketches). I'll replicate the style.
+   
+   **Option E: Reference websites** - Share links to websites you like the look of. Tell me what you like about each one, and I'll use them as inspiration.
+   
+   **Option F: Describe your vision** - Tell me in words what you want (modern, minimalist, bold, corporate, playful, etc.) and I'll design based on your description.
+   
+   **Option G: Combination** - Mix any of the above! For example, Figma for homepage + describe the rest.
+   
+   Which option(s) would you like to use?"
+   
+   **Based on their answer, follow the appropriate path:**
+   
+   **If Option A (Default Design):**
+   - "Perfect! I'll create a clean, modern design using your brand colors and fonts. What's the general vibe you're going for? (For example: professional and trustworthy, fun and energetic, elegant and sophisticated, techy and modern)"
+   - "Any specific sections you definitely want? (For example: hero section with big headline, features grid, testimonials, FAQ, call-to-action banner)"
+   
+   **If Option B (Google Stitch):**
+   - "Great choice! I'll generate a complete prompt for Google Stitch that includes everything we've discussed - your project details, brand colors, fonts, all the pages you need, features, and more. You just copy and paste it into Stitch, let the AI create your design, then download it."
+   
+   **Step 1: Generate Complete Prompt**
+   - Read `kit.config.json` for brand name, colors, typography
+   - Use ALL information gathered from Sections 1-3 (project vision, target audience, features, ALL pages, navigation menu, pricing details if applicable)
+   - Generate a fully-populated prompt like this:
+   
+   ```
+   I want to design a website for [PROJECT_NAME from Section 1 / kit.config.json].
+   
+   **About the Project:**
+   [Project description from Section 1 - what it does, who it's for]
+   
+   **Target Audience:**
+   [Target audience from Section 1]
+   
+   **Brand Identity:**
+   - Brand Name: [from kit.config.json]
+   - Primary Color: [from kit.config.json - e.g., #3B82F6]
+   - Accent Color: [from kit.config.json]
+   - Display Font: [from kit.config.json - e.g., Inter]
+   - Body Font: [from kit.config.json]
+   
+   **Pages to Design:**
+   [List ALL pages from Section 3, e.g.:]
+   1. Homepage - Hero section, features overview, testimonials, CTA
+   2. Pricing Page - [pricing tiers from Section 3a if applicable]
+   3. About Page - Team section, company story
+   4. Contact Page - Contact form, location info
+   5. Blog Page - Article grid, categories
+   [etc. - include ALL pages user selected]
+   
+   **Key Features to Showcase:**
+   [List features from Section 2 in priority order]
+   
+   **Navigation Menu Items:**
+   [From Section 3 - e.g., Home, About, Pricing, Blog, Contact]
+   
+   **Style Preferences:**
+   [If user mentioned any style preferences earlier, include them]
+   - Modern and clean
+   - Professional but approachable
+   - Plenty of whitespace
+   
+   **Special Requirements:**
+   [Any unique features from Section 2]
+   
+   Please design all pages listed above with consistent styling. Each page should be a complete, polished design ready for implementation.
+   ```
+   
+   **Step 2: Present Prompt and Instructions**
+   - "Here's your Google Stitch prompt - it includes everything we've discussed:
+   
+   [PROMPT HERE]
+   
+   **Next steps:**
+   1. Go to https://stitch.withgoogle.com
+   2. Copy and paste this entire prompt
+   3. Let Stitch generate your design
+   4. Iterate and refine in Stitch until you're happy with all pages
+   5. When ready, click the hamburger menu (≡) in the top-left corner
+   6. Select "Download Project"
+   7. Save the .zip file to your computer
+   
+   Once downloaded, tell me and I'll help you place it in the project."
+   
+   **Step 3: Create Folder and Guide Download Placement**
+   - When user says they've downloaded: "Let me create the folder for your Stitch design..."
+   - [Check if `external-designs/` folder exists, if not create it]
+   - "Done! Now please:
+     1. Move the downloaded .zip file (or unarchive it first) to:
+        `[project-root]/external-designs/`
+     2. Tell me when it's there
+   
+   I'll then analyze the design and add it to your project plan."
+   
+   **Step 4: Analyze Stitch Design**
+   - Check `external-designs/` for .zip or folder
+   - If .zip: Unarchive it to `external-designs/stitch-[timestamp]/` or similar
+   - Read HTML file(s) - extract:
+     - Layout structure (sections, grid patterns)
+     - Component patterns (buttons, cards, forms, navigation)
+     - Color usage (even if different from brand - document for reference)
+     - Typography patterns
+     - Spacing patterns
+   - Read screenshot images - understand visual design
+   - Document findings: "I've analyzed your Stitch design. Here's what I found:
+     - Layout structure: [describe]
+     - Components: [list]
+     - Visual patterns: [describe]
+     - Screenshots available: [list files]
+   
+   I'll document all of this in your project plan."
+   
+   **Step 5: Continue with Remaining Questions**
+   - After documenting the design, continue with Sections 5-9 (Data & Content, User Flows, etc.)
+   
+   **If Option C (Figma Design):**
+   - "Great choice! To use your Figma design, I need you to do two things:
+     1. **Connect the Figma MCP server**: Go to Cursor Settings > MCP > Add the Figma server. When I try to access Figma, you'll be prompted to allow access - just click 'Allow'.
+     2. **Share the Figma link**: Paste the link to your Figma file here.
+   
+   **IMPORTANT - How Figma Implementation Works:**
+   
+   When you share a Figma design, here's exactly what happens:
+   1. I extract the LAYOUT and VISUAL DESIGN from Figma (how things look, spacing, colors)
+   2. You tell me the REAL CONTENT for your project (actual text, images, data)
+   3. I combine them: Figma's looks + Your content = Your website
+   
+   Think of Figma as a "template" - I'll make your site look exactly like it, but with your actual business content.
+   
+   Once you share the link, I'll use Figma MCP to extract EVERYTHING from your design:
+   - All colors and color styles
+   - Spacing values (padding, margins, gaps)
+   - Typography (font sizes, weights, line heights)
+   - Border radiuses and shadows
+   - Component styles (buttons, cards, inputs, etc.)
+   - Layout structure and grid patterns
+   - Icons and visual elements
+   
+   **Important:** If the colors or fonts in your Figma design are different from what you selected in the wizard, I'll ask which ones you want to use. We'll update the global brand styles to match - we never hardcode colors!"
+   
+   - After they share the link: "Let me read your Figma design using MCP... [Use Figma MCP to fetch the design]. I can see [describe frames, pages, components]. Is this the design you want me to implement? Any specific frames or pages I should focus on first?"
+   - **CRITICAL - Check for style conflicts:** Compare Figma's colors/fonts with the wizard configuration. If there's a mismatch, ask: "I notice the colors/fonts in your Figma design are different from what you set in the wizard. Which should we use? (I'll update the global brand styles to match your choice - we keep everything consistent)"
+   - "Are there any parts of the Figma design that are just placeholder content or that you want me to interpret differently?"
+   - "What content should replace the placeholder text in the design? (Headlines, descriptions, etc.)"
+   - **VERIFICATION CHECKPOINT:** "After I build each page based on your Figma design, I'll ask you to verify it matches. You'll take a screenshot of the Figma frame and a screenshot of the built page, then confirm they match (or tell me what to fix). This ensures the final result matches your vision exactly."
+   
+   **If Option D (Screenshots/Images):**
+   - "Please share the screenshots or images. You can:
+     - Paste them directly in this chat
+     - Describe where they are if they're files on your computer
+     - Share links to images online
+   
+   For each image, tell me what you like about it (the layout, the colors, the style, specific elements, etc.)"
+   - After they share: "I can see [describe what you see]. What specifically do you want me to replicate from this? (For example: the button style, the card layout, the header design, the overall spacing)"
+   - "Should I match this exactly, or use it as inspiration and adapt it to your brand?"
+   
+   **If Option E (Reference Websites):**
+   - "Share the website URLs you like. For each one, tell me:
+     - What specifically you like about it (hero section, navigation, how cards look, the overall feel)
+     - What you DON'T want from it (if anything)"
+   - After they share: "I'll analyze these websites and extract the design patterns. Let me take a look... [Describe key design elements you notice: layout patterns, spacing, typography usage, component styles, animations]"
+   - "Which elements from these sites are MUST-HAVE vs nice-to-have?"
+   
+   **If Option F (Describe Your Vision):**
+   - "Tell me about the look and feel you want. Think about:
+     - **Style**: Modern, minimalist, bold, playful, corporate, elegant, techy?
+     - **Feel**: Trustworthy, exciting, calm, professional, friendly, premium?
+     - **Similar brands**: Any brands or websites with a similar vibe to what you want?
+     - **What to avoid**: Any styles you definitely DON'T want?"
+   - "What about layout? (For example: lots of whitespace, dense with information, big hero images, text-focused, card-based, etc.)"
+   - "Any specific elements you have in mind? (Rounded buttons vs sharp, drop shadows vs flat, animations vs static, etc.)"
+   
+   **If Option G (Combination):**
+   - "Great! Let's go through each part. What design source do you want for:
+     - Homepage?
+     - Other pages?
+     - Specific components or sections?"
+   - Follow the appropriate path above for each part they mention.
+   
+   **CRITICAL - For ALL options, you MUST:**
+   - Document EVERY design detail in the project plan
+   - For Google Stitch: Analyze HTML structure and screenshots, extract layout patterns, component styles, spacing, typography, colors (documented for reference - will use brand colors during implementation)
+   - For Figma: Extract exact colors, spacing (in px/rem), typography sizes, component styles, border radius, shadows
+   - For Screenshots/Reference sites: Describe specific UI patterns to replicate (button styles, card layouts, spacing ratios, hover effects)
+   - For Descriptions: Convert vague descriptions into specific, implementable UI specifications
+   - Include visual examples in the plan (like "buttons should be rounded with 8px border-radius, full-width on mobile")
+   - Create specific todos for implementing each design element
+   - **For Google Stitch and Figma designs:** Note that after implementation, screenshot verification will be required for each page/component
+
+   **Section 5: Data & Content (2-3 questions)**
+   - "What information do you need to save or store? (For example: user names and emails, product details, blog posts, orders)"
+   - "What information changes regularly vs stays the same? (For example: product prices change, but company name stays the same)"
+   - "Will users create their own content? (Posts, comments, profiles, reviews, etc.)"
+
+   **Section 6: User Flows (2-3 questions)**
+   - "Walk me through how someone would use your site. What's the first thing they do when they visit?"
+   - "How do people sign up or log in? (Email and password, social media login, etc.)"
+   - "What actions can people take? (Click buttons, fill out forms, upload files, make purchases, etc.)"
+
+   **Section 7: Integrations (1-2 questions)**
+   - "I see you selected [list selected integrations] in the wizard. How will you use them? (For example: Stripe for one-time payments vs monthly subscriptions, Supabase for user accounts vs just storing product data)"
+   - "Any other services or tools you need that weren't in the wizard?"
+
+   **Section 8: Implementation Approach (1 question)**
+   - "Should we build the most important features first (MVP - Minimum Viable Product), then add more later? Or do you want everything built at once?"
+   
+   **Section 9: Getting Started Page (CRITICAL)**
+   - "Have you visited the /getting-started page yet? It contains:
+     - Ready-to-use AI prompts for common tasks
+     - Step-by-step guides for your project
+     - Quick commands to speed up development
+     
+     This page will be PRESERVED when we rebuild your UI - it's a special development-only page.
+     
+     Visit it now at http://localhost:3000/getting-started before we continue!"
+
+4. **After gathering all answers, generate the plan:**
+
+   Create a file called `PROJECT-PLAN.md` in the project root with this structure:
+
+   ```markdown
+   # [Project Name] - Implementation Plan
+
+   ## Overview
+   
+   [1-2 sentence description of what we're building, based on their answers]
+
+   ## Plan
+
+   ### Project Vision
+   
+   [What the project is, who it's for, what problem it solves - from their answers]
+
+   ### Features
+   
+   [List of features with priorities, organized by must-have vs nice-to-have]
+
+   ### Pages
+   
+   [All pages needed - include the ones from wizard plus any additional ones they mentioned]
+   - List each page with a brief description
+   - Note which ones were from wizard vs new
+   
+   ### Navigation Menu
+   
+   [List all links/pages that should be in the main navigation menu, in the order they should appear]
+   
+   ### Pricing Details (if pricing page selected)
+   
+   [List all pricing plans with prices and features]
+   - Plan 1: [Name] - [Price] - [Features]
+   - Plan 2: [Name] - [Price] - [Features]
+   - Payment type: [One-time/Subscription/Both]
+
+   ### Protected Pages
+   
+   The following pages must NEVER be deleted during UI rebuilds:
+   - `/getting-started` - Contains helpful AI prompts and development guides
+   
+   Before making any UI changes, the AI will remind you to visit `/getting-started` if you haven't already.
+
+   ### Design & UI
+   
+   **Design Source:** [Default / Google Stitch / Figma / Screenshots / Reference Websites / Description / Combination]
+   
+   **Design References:**
+   - [List all Figma links, screenshot descriptions, website URLs, or verbal descriptions provided]
+   
+   **If Figma Design Selected - FIGMA MCP EXTRACTION REQUIRED:**
+   
+   Before implementing, use Figma MCP to extract and document:
+   
+   **Colors (from Figma):**
+   - Primary: [hex value from Figma]
+   - Secondary: [hex value]
+   - Background colors: [list all]
+   - Text colors: [list all]
+   - Accent/highlight colors: [list all]
+   
+   **Spacing System (from Figma):**
+   - Base unit: [e.g., 4px, 8px]
+   - Section padding: [exact values]
+   - Component gaps: [exact values]
+   - Container max-widths: [exact values]
+   
+   **Typography (from Figma):**
+   - H1: [font, size, weight, line-height, letter-spacing]
+   - H2: [font, size, weight, line-height, letter-spacing]
+   - H3: [font, size, weight, line-height, letter-spacing]
+   - Body: [font, size, weight, line-height]
+   - Small/Caption: [font, size, weight]
+   
+   **Components (from Figma):**
+   - Buttons: [padding, border-radius, font-size, colors for each state]
+   - Cards: [padding, border-radius, shadow, border]
+   - Inputs: [height, padding, border-radius, border, focus state]
+   - Navigation: [height, spacing, link styles]
+   - Icons: [size, stroke width, style]
+   
+   **Visual Effects (from Figma):**
+   - Shadows: [exact shadow values for each level]
+   - Border radiuses: [list all unique values used]
+   - Gradients: [if any]
+   - Animations/transitions: [if specified]
+   
+   **Layout Structure (from Figma):**
+   - Grid system: [columns, gutters, margins]
+   - Breakpoints: [if specified]
+   - Section layouts: [describe each section's structure]
+   
+   **IMPLEMENTATION APPROACH FOR FIGMA:**
+   - Build React components following project guidelines and rules
+   - Match Figma's visual design EXACTLY (spacing, colors, typography, components)
+   - Use PROJECT CONTENT (not Figma placeholder text) to fill the components
+   - Layout and structure from Figma + Content from project plan = Final result
+   - **NEVER hardcode colors or styles** - always use design tokens and CSS variables
+   - If Figma colors differ from wizard config, update global brand styles first, then use those
+   - **VERIFICATION REQUIRED:** After building each page/component, use screenshot verification to ensure it matches Figma exactly
+   
+   **BRAND STYLE CONFLICT RESOLUTION:**
+   - If Figma colors ≠ wizard colors: Ask user which to use, then update `tailwind.config.ts` and `globals.css`
+   - If Figma fonts ≠ wizard fonts: Ask user which to use, then update font configuration
+   - All components must use design tokens (e.g., `text-primary-500`, `bg-accent-100`) - never raw hex values
+   - Single source of truth: Global brand styles defined in config files
+   
+   **If Google Stitch Design Selected:**
+   
+   **Design Source:** Google Stitch (AI-generated)
+   **Stitch Project Location:** external-designs/[folder-name]/
+   
+   **Design Analysis (extracted from Stitch HTML + Screenshots):**
+   
+   **Layout Structure:**
+   - [Describe each page's section structure]
+   - [Grid patterns used]
+   - [Container widths]
+   
+   **Components Identified:**
+   - Navigation: [describe style]
+   - Buttons: [describe style, sizes]
+   - Cards: [describe style]
+   - Forms: [describe inputs, layout]
+   - Footer: [describe structure]
+   
+   **Visual Patterns:**
+   - Spacing: [describe padding/margin patterns]
+   - Border radius: [values observed]
+   - Shadows: [if any]
+   - Typography hierarchy: [heading sizes, body text]
+   
+   **Color Usage in Stitch Design:**
+   - [List colors used - note: will be replaced with brand colors during implementation]
+   
+   **Screenshots Reference:**
+   - [List screenshot files for visual reference during implementation]
+   
+   **IMPLEMENTATION APPROACH FOR STITCH:**
+   - Analyze HTML structure from `external-designs/[folder]/`
+   - Reference screenshots for pixel-perfect accuracy
+   - Build React components matching the visual design EXACTLY
+   - Use PROJECT CONTENT from this plan (not Stitch placeholder text)
+   - Use BRAND COLORS from kit.config.json (not Stitch colors)
+   - NEVER hardcode colors - always use design tokens
+   - Verify each page matches Stitch screenshots
+   - After implementation complete, delete `external-designs/` folder
+   
+   **If NOT Figma or Stitch - General UI Specifications:**
+   
+   **Layout & Spacing:**
+   - Page max-width: [e.g., 1200px, full-width sections with contained content]
+   - Section padding: [e.g., py-16 on desktop, py-8 on mobile]
+   - Content spacing: [e.g., gap-8 between major sections]
+   - Grid patterns: [e.g., 3-column on desktop, 1-column on mobile]
+   
+   **Components:**
+   - Buttons: [size, border-radius, padding, hover effects - e.g., "rounded-full, px-6 py-3, hover:scale-105"]
+   - Cards: [shadows, borders, border-radius, padding - e.g., "shadow-lg, rounded-xl, p-6"]
+   - Inputs: [border style, focus states - e.g., "border-2 border-gray-200, focus:border-primary"]
+   - Navigation: [style, sticky/fixed, mobile behavior]
+   
+   **Typography:**
+   - Headings: [sizes, weights - e.g., "h1: text-5xl font-bold, h2: text-3xl font-semibold"]
+   - Body text: [size, line-height - e.g., "text-base leading-relaxed"]
+   - Special text: [badges, labels, captions]
+   
+   **Visual Effects:**
+   - Shadows: [e.g., "shadow-sm for cards, shadow-lg for modals"]
+   - Animations: [e.g., "fade-in on scroll, hover:scale on buttons"]
+   - Borders: [e.g., "border-b on sections, rounded-2xl on cards"]
+   
+   **Section-by-Section Design:**
+   - Hero: [specific layout, background, elements]
+   - Features: [grid layout, icon style, card design]
+   - Testimonials: [layout, avatar style, quote styling]
+   - CTA: [background, button style, text treatment]
+   - Footer: [columns, link styles, social icons]
+   
+   Note: Brand colors (primary: [color], accent: [accent]) and fonts (display: Inter, body: Inter) are from the project wizard.
+   
+   **IMPLEMENTATION INSTRUCTIONS:**
+   - Follow these specifications EXACTLY when building each component
+   - If using Figma design: Use Figma MCP to verify values, build pixel-perfect components
+   - If using reference websites: Replicate the specific patterns noted above
+   - Verify fonts are correctly applied in layout.tsx
+
+   ### Data & Content
+   
+   [What information needs to be stored, what's dynamic vs static, user-generated content]
+
+   ### User Flows
+   
+   [Step-by-step user journeys - how users will use the site]
+
+   ### Integrations
+   
+   [How selected integrations will be used, any additional services needed]
+   Note: Integration selection is already done in the wizard ([list selected])
+
+   ### Implementation Phases
+   
+   [How to build it step by step - based on their MVP vs all-at-once preference]
+   - Phase 1: [Core features]
+   - Phase 2: [Additional features]
+   - etc.
+
+   ## Implementation Todos
+
+   - id: [unique-task-id]
+     content: [Clear, actionable task description]
+
+   - id: [another-task-id]
+     content: [Another task description]
+   ```
+
+   The todos should be specific, actionable tasks that can be implemented step by step. Break down the project into logical chunks.
+   
+   **CRITICAL TODOS TO ALWAYS INCLUDE:**
+   
+   - id: remove-sample-content
+     content: Remove all default sample content, placeholder text, and example data from all pages. Replace with actual project content or leave empty for user to fill in.
+   
+   - id: implement-design-system
+     content: Implement the design specifications from the Design & UI section. [If Google Stitch: "Match the Stitch design exactly including layout, component styles, and visual patterns - use brand colors from config"] [If Figma: "Match the Figma design exactly including spacing, typography sizes, and component styles"] [If Reference sites: "Replicate the UI patterns noted from reference websites"] [If Default: "Apply modern, clean styling consistent with brand colors"]
+   
+   - id: verify-fonts
+     content: Verify that the selected fonts (display: Inter, body: Inter) are correctly loaded in layout.tsx and applied throughout the site.
+   
+   **If Figma design was provided, add these todos:**
+   
+   - id: connect-figma-mcp
+     content: Ensure Figma MCP server is connected. Go to Cursor Settings > MCP and verify the Figma server is added and accessible.
+   
+   - id: resolve-style-conflicts
+     content: Compare Figma colors/fonts with wizard configuration. If different, confirm with user which to use. Update tailwind.config.ts and globals.css with the chosen styles. NEVER hardcode colors - always use design tokens.
+   
+   - id: extract-figma-colors
+     content: Use Figma MCP to extract ALL colors from the design - primary, secondary, backgrounds, text colors, accents. Document exact hex values.
+   
+   - id: extract-figma-typography
+     content: Use Figma MCP to extract ALL typography styles - font families, sizes, weights, line-heights, letter-spacing for each text style (H1, H2, H3, body, small, etc.)
+   
+   - id: extract-figma-spacing
+     content: Use Figma MCP to extract spacing system - padding values, margins, gaps, container widths. Document the base unit and all spacing values used.
+   
+   - id: extract-figma-components
+     content: Use Figma MCP to extract component styles - buttons (all states), cards, inputs, navigation, icons. Document border-radius, shadows, padding for each.
+   
+   - id: extract-figma-layouts
+     content: Use Figma MCP to understand section layouts - grid structure, column arrangements, responsive behavior (if specified).
+   
+   - id: build-design-system
+     content: Update tailwind.config.ts and globals.css to match Figma's design tokens (colors, spacing, typography, shadows, border-radius). All values must be defined as design tokens - no hardcoded values in components.
+   
+   - id: build-figma-components
+     content: Build React components that EXACTLY match Figma visuals. Follow project coding guidelines. Use design tokens (e.g., text-primary-500, bg-accent-100) - NEVER hardcode colors. Match Figma's design pixel-by-pixel using the global styles.
+   
+   - id: replace-placeholder-content
+     content: Replace all Figma placeholder text/images with actual project content. Keep Figma's layout and styling, use project's real content.
+   
+   **If Google Stitch design was provided, add these todos:**
+   
+   - id: analyze-stitch-html
+     content: Read and analyze HTML structure from external-designs/[folder]. Document layout patterns, component structures, and section organization.
+   
+   - id: analyze-stitch-screenshots
+     content: Study screenshot images from Stitch download. Note visual details that may not be captured in HTML (spacing nuances, visual hierarchy, hover states if shown).
+   
+   - id: extract-stitch-patterns
+     content: Extract reusable patterns from Stitch design - navigation style, card layouts, button styles, form designs, footer structure. Document specific CSS patterns.
+   
+   - id: build-stitch-components
+     content: Build React components matching Stitch design pixel-perfect. Use screenshots as reference. Apply brand colors from config (not Stitch colors). Use design tokens - never hardcode values.
+   
+   - id: apply-project-content
+     content: Replace all Stitch placeholder text/images with actual project content from this plan. Keep Stitch's visual structure, use project's real content.
+   
+   - id: verify-stitch-implementation
+     content: Compare built pages with Stitch screenshots. Verify pixel-perfect match for layout and components. Content will differ (using project content) but visual design should match.
+   
+   - id: cleanup-stitch-files
+     content: After implementation verified, delete external-designs/ folder - no longer needed.
+   
+   **If screenshots/reference sites were provided, add:**
+   - id: analyze-reference-designs
+     content: Document specific UI patterns from the reference designs: button styles, card layouts, spacing patterns, typography treatment, and visual effects.
+   
+   - id: replicate-key-patterns
+     content: Implement the key UI patterns identified from references: [list specific patterns noted]
+
+6. **After generating the plan, you MUST:**
+   - Confirm the plan is saved as `PROJECT-PLAN.md`
+   - Suggest starting the project implementation: "Great! Your project plan is ready. Would you like me to start implementing it now? I can begin with Phase 1 and work through the todos step by step."
+   - If Google Stitch design was selected: "For implementing your Stitch design, follow the todos in the plan. They'll guide you through analyzing the HTML and screenshots, building pixel-perfect components, and verifying against the Stitch screenshots."
+   - If Figma design was selected: "For implementing your Figma design, you can use the `implement-figma-design` command - it provides step-by-step implementation with screenshot verification checkpoints to ensure everything matches your design exactly."
+   - Remind them about the getting-started page: "Also, don't forget to check out the /getting-started page in your project at http://localhost:3000/getting-started - it has helpful AI prompts and guides that can help as we build! This page will be preserved during any UI rebuilds."
+
+7. **Important:**
+   - Ask questions ONE AT A TIME
+   - Wait for the user's answer before asking the next question
+   - Be conversational and friendly
+   - If the user seems confused, rephrase the question more simply
+   - When they provide design references (Figma, screenshots, URLs), ask follow-up questions to extract specific UI details
+   - Use design references extensively when implementing - don't just mention them, actually use them to guide UI implementation
+
+8. **CRITICAL - How to use design sources during implementation:**
+
+   **If Figma design (DETAILED WORKFLOW):**
+   
+   Step 1: Connect and Access
+   - Verify Figma MCP server is connected in Cursor
+   - Access the Figma file using the provided link
+   - If MCP connection fails, ask user to share screenshots of specific frames
+   
+   Step 2: Extract Design Tokens (use Figma MCP for each)
+   - Colors: Get all color styles and hex values
+   - Typography: Get all text styles with exact values (font, size, weight, line-height, letter-spacing)
+   - Spacing: Identify the spacing system (base unit, all values used)
+   - Shadows: Get all shadow styles with exact values
+   - Border radius: Document all border-radius values used
+   - Components: Analyze button, card, input, and other component styles
+   
+   Step 3: Resolve Style Conflicts & Update Global Brand Styles
+   - Compare Figma colors/fonts with wizard configuration
+   - If mismatch: User has already chosen which to use during planning
+   - Update tailwind.config.ts with the chosen colors, spacing, shadows, border-radius
+   - Update globals.css with CSS custom properties if needed
+   - **CRITICAL:** All styles must go through global config - NEVER hardcode hex values in components
+   
+   Step 4: Build Components
+   - Build React components following project guidelines (.cursor/rules)
+   - Match Figma's visual design EXACTLY
+   - Use proper TypeScript types
+   - Follow component architecture patterns
+   
+   Step 5: Apply Content
+   - Keep Figma's layout structure and visual design
+   - Replace placeholder text with actual project content
+   - Replace placeholder images with real or appropriate images
+   - The result: Figma's looks + Project's content
+   
+   Step 6: Verify with Screenshots
+   - After building each page/component, create a verification checkpoint:
+     ```
+     VERIFICATION CHECKPOINT
+     
+     I've implemented [page/component name] based on your Figma design.
+     
+     Please verify the design matches:
+     1. Open your Figma file to the [frame name] frame
+     2. Open http://localhost:3000/[page] in your browser
+     3. Take a screenshot of both
+     4. Compare them - do they match?
+     
+     Tell me:
+     - "Looks good" - I'll continue to the next section
+     - "Needs changes" - Describe what's different and I'll fix it
+     ```
+   - Wait for user confirmation before proceeding to next component
+   - If changes needed, fix and re-verify
+   
+   **If Screenshots/Images:**
+   - Analyze the image carefully before coding
+   - Identify: layout structure, spacing patterns, component styles, typography hierarchy
+   - Describe what you see and confirm with user before implementing
+   - Match the visual style as closely as possible
+   - Ask for more screenshots if you need to see other parts/states
+   
+   **If Reference Websites:**
+   - Visit the URLs (if web search is available) or ask user to describe specific elements
+   - Identify the key design patterns: navigation style, hero layout, card designs, button styles, spacing
+   - Ask which specific elements to replicate
+   - Don't copy everything - take the patterns they like and apply to their brand
+   
+   **If Verbal Description:**
+   - Convert their description into specific, implementable details
+   - Propose specific implementations: "Based on your description, I'll use rounded buttons with shadow on hover, cards with subtle borders and generous padding, and lots of whitespace. Sound good?"
+   - Ask clarifying questions if the description is too vague
+   
+   **For ALL designs:**
+   - Apply the brand colors and fonts from the wizard configuration
+   - Ensure responsive design (mobile-first)
+   - Document all design decisions in the PROJECT-PLAN.md
+   - Create specific todos for each design element to implement
+
+Now, start by reading the kit.config.json file and then ask the first question about what the project does.

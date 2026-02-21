@@ -1,0 +1,51 @@
+{
+  "projectName": "vibe-coding-starter-kit-web",
+  "projectPath": "/Users/daniels.pitkevics/Desktop",
+  "brand": {
+    "name": "Vibe Coding Starter Kit",
+    "tagline": "Build Your Business In Hours Not Weeks",
+    "description": "A comprehensive starter kit that allows coders and non-coders to quickly start their new business with pre-configured tools, integrations, and AI-powered assistance."
+  },
+  "colors": {
+    "primary": "#84CC16",
+    "accent": "#22C55E",
+    "neutral": "#1C2B21"
+  },
+  "typography": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "integrations": {
+    "supabase": false,
+    "stripe": true,
+    "resend": true,
+    "posthog": false,
+    "n8n": false,
+    "googleAnalytics": true
+  },
+  "mcpServers": {
+    "figma": false,
+    "stripe": true,
+    "supabase": false
+  },
+  "pages": {
+    "landing": true,
+    "auth": false,
+    "dashboard": false,
+    "blog": false,
+    "pricing": true,
+    "contact": true,
+    "styleGuide": true
+  },
+  "middleware": {
+    "i18n": false,
+    "supportedLocales": [
+      "en"
+    ],
+    "defaultLocale": "en",
+    "rateLimitApi": "100/minute",
+    "rateLimitAuth": "5/minute",
+    "requestLogging": false
+  }
+}

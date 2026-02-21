@@ -1,0 +1,11 @@
+I need to work with my Supabase database. Please use the Supabase MCP server to:
+
+[CHOOSE ONE OR MORE]
+- Create a table called "[TABLE_NAME]" with columns: [COLUMN_1], [COLUMN_2], [COLUMN_3]
+- Show me the current database schema
+- Run this query: [YOUR SQL QUERY]
+- Add a column "[COLUMN_NAME]" of type [TYPE] to the "[TABLE_NAME]" table
+- Find all records in "[TABLE_NAME]" where [CONDITION]
+
+If you need authentication, I'll connect when prompted.
+

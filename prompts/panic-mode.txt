@@ -1,0 +1,15 @@
+HELP! Something is broken and I don't know what to do.
+
+What I see:
+- [DESCRIBE WHAT'S HAPPENING]
+
+What I was doing before it broke:
+- [WHAT DID YOU CHANGE OR CLICK?]
+
+Please:
+1. Stay calm and help me understand what went wrong
+2. Give me the simplest fix first
+3. If needed, tell me to run: npm run fix:vibe
+
+Don't overwhelm me with technical details - just help me get it working again.
+

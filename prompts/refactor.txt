@@ -1,0 +1,12 @@
+I think this file/component needs cleanup: [FILENAME]
+
+Issues I've noticed:
+- [DESCRIBE WHAT SEEMS MESSY OR CONFUSING]
+
+Please:
+1. Review the code and identify what could be improved
+2. Explain each improvement in plain English
+3. Ask if I want to proceed before making changes
+
+Keep the same functionality - only improve the code organization and readability.
+

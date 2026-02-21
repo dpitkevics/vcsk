@@ -1,0 +1,15 @@
+I need to connect to this API/service: [API NAME]
+
+The API documentation is: [LINK OR PASTE RELEVANT PARTS]
+
+I want to:
+- [WHAT DATA TO FETCH/SEND]
+- [WHERE TO DISPLAY/USE IT]
+
+Please:
+1. Tell me what environment variables I need to add
+2. Explain the setup steps in plain English
+3. Ask clarifying questions before writing code
+
+Handle errors gracefully - show friendly messages, not technical errors.
+

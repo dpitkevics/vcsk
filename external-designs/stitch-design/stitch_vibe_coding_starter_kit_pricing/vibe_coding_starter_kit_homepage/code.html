@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vibe Coding Starter Kit - Build Your Business Fast</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#84CC16",
+                        "primary-hover": "#65a30d",
+                        "accent": "#22C55E",
+                        "background-dark": "#0f1510", 
+                        "background-card": "#161b14",
+                        "surface": "#1C2B21",
+                        "surface-light": "#27362b",
+                        "text-main": "#f0fdf4",
+                        "text-muted": "#a1a1aa",
+                        "border-color": "#2e3b2f"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1C2B21; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2e3b2f; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3f4f40; 
+        }
+        .glass-panel {
+            background: rgba(28, 43, 33, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(132, 204, 22, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-text-main antialiased selection:bg-primary/30">
+<nav class="sticky top-0 z-50 w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-background-dark shadow-[0_0_15px_rgba(132,204,22,0.4)]">
+<span class="material-symbols-outlined text-xl font-bold">terminal</span>
+</div>
+<span class="text-lg font-bold tracking-tight text-white">Vibe Coding</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-400 hover:text-primary transition-colors" href="#features">Features</a>
+<a class="text-sm font-medium text-gray-400 hover:text-primary transition-colors" href="#demo">Demo</a>
+<a class="text-sm font-medium text-gray-400 hover:text-primary transition-colors" href="#comparison">Comparison</a>
+<a class="text-sm font-medium text-gray-400 hover:text-primary transition-colors" href="#pricing">Pricing</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:flex h-9 items-center justify-center rounded-lg bg-primary px-5 text-sm font-bold text-background-dark transition-all hover:bg-primary-hover hover:shadow-[0_0_20px_rgba(132,204,22,0.3)]" href="#pricing">
+                    Get Started
+                </a>
+<button class="md:hidden p-2 text-white hover:text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-32">
+<div class="absolute inset-0 -z-10">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] opacity-40"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-accent/10 rounded-full blur-[100px] opacity-30"></div>
+</div>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+<div class="flex flex-col gap-6 max-w-2xl">
+<div class="inline-flex w-fit items-center gap-2 rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs font-medium text-primary shadow-sm backdrop-blur-sm">
+<span class="flex h-2 w-2 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#84CC16]"></span>
+                    New: Cursor AI Integration V2.0
+                </div>
+<h1 class="text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.1]">
+                    Build Your Business In <span class="relative whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-r from-primary via-lime-400 to-accent">Hours</span>, Not Weeks.
+                </h1>
+<p class="text-lg text-gray-400 leading-relaxed max-w-lg">
+                    The all-in-one starter kit for non-tech founders using Cursor AI. Zero config, SEO optimized, and Stripe ready. Launch your MVP this weekend.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-2">
+<a class="flex h-12 items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-background-dark shadow-[0_0_20px_rgba(132,204,22,0.25)] transition-all hover:translate-y-[-2px] hover:shadow-[0_0_25px_rgba(132,204,22,0.4)] hover:bg-primary-hover" href="#pricing">
+                        Get the Kit
+                        <span class="material-symbols-outlined ml-2 text-xl">arrow_forward</span>
+</a>
+<a class="flex h-12 items-center justify-center rounded-lg border border-white/10 bg-white/5 px-8 text-base font-semibold text-white transition-all hover:bg-white/10 hover:border-white/20" href="#demo">
+<span class="material-symbols-outlined mr-2 text-xl text-primary">play_circle</span>
+                        Watch Demo
+                    </a>
+</div>
+<div class="flex items-center gap-4 pt-4 text-sm text-gray-400">
+<div class="flex -space-x-2">
+<img alt="User avatar smiling woman" class="inline-block h-8 w-8 rounded-full ring-2 ring-background-dark object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCluNQ8pv48z66beZPoHiLljlP_Yxem9uNXiPE4o2XIOn29Pp7tUcDdyvK3WH4X8O52XwMS853U95gNZIuzl4gfq8atketlApHbOzjdGpWuNPxW576Fxnj85LQf98E9Pi7DzOL3jwDT69Vpvsba8Gyo-obSdcZ-3X_8YVIlz_rd4ROqvVqm1j9WqU3zixajpI74Lrnrsfox67mZzvQoMsvJNfG5LlS3t3NjjV-LQL8ofZ9nU0_Ko8LKDjqnQNngZ7PnkHHlAIgihCE"/>
+<img alt="User avatar man with beard" class="inline-block h-8 w-8 rounded-full ring-2 ring-background-dark object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYU2gsi9ThAkfEVy8jftukVEG6dcrZvAjG4nDkIGxMISFIQiAAGy3aLjZvXQYA0KRwkAIu_E9GwWq5r4tycpal_ArcLpFZuAtVBiNnCkInBN0i-yhaIvsd7TNqfJO5_zWlAF_F-2EAicA3TfSFzDM0MkFw5Od6hbe90Eh35y-XGCiSl6bIEGEYs3OciNewDgOHTa9UuxRI_TCORTtJWp62YwW-rFdl35CzNKvpNudt67euI4uZJVbPMHhfl6Yj9gYKdx8gtnrL128"/>
+<img alt="User avatar young professional" class="inline-block h-8 w-8 rounded-full ring-2 ring-background-dark object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAmrxdGrVgTc3rbEFg7mKQhJIpj6yvl3BGOiI42M5tthu2JSGSW7w7vQwSZAE1HTjKa7ki2-q2B6KNQ3C2wUd8RDvoGpd6UYGT3fD9VPONss_dKZeKdX-WAJmDUenzh__xbuyuz4S5SLhingSmUHY-gJCsHhQkGtsLJyY8LOEdOAJdo9jZoLc4R8ZYsERibrJ0l_PI2u5aOwFINoimFe8XhsaO5RJ7rhO6APcEBGd0JxFq9VHDrh9H7nzzrzDnDvuJShZNdLGSP0c"/>
+</div>
+<p>Trusted by <span class="font-bold text-white">500+ builders</span></p>
+</div>
+</div>
+<div class="relative lg:ml-auto w-full max-w-[600px]">
+<div class="relative rounded-2xl bg-[#0D1117] p-2 shadow-2xl ring-1 ring-white/10">
+<div class="absolute -top-10 -right-10 h-32 w-32 rounded-full bg-primary/20 blur-2xl"></div>
+<div class="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-accent/20 blur-2xl"></div>
+<div class="flex items-center gap-2 border-b border-white/5 bg-[#161b22] px-4 py-3 rounded-t-xl">
+<div class="flex gap-1.5">
+<div class="h-3 w-3 rounded-full bg-red-500/80"></div>
+<div class="h-3 w-3 rounded-full bg-yellow-500/80"></div>
+<div class="h-3 w-3 rounded-full bg-green-500/80"></div>
+</div>
+<div class="ml-4 flex rounded bg-black/30 border border-white/5 px-3 py-1 text-xs font-mono text-gray-400">
+                            vibe-kit/src/App.tsx
+                        </div>
+</div>
+<div class="bg-[#0D1117] p-4 rounded-b-xl overflow-hidden relative aspect-[4/3] group">
+<div class="font-mono text-sm text-gray-300 leading-relaxed">
+<span class="text-purple-400">export default</span> <span class="text-blue-400">function</span> <span class="text-yellow-200">App</span>() {<br/>
+                              <span class="text-purple-400">return</span> (<br/>
+                                &lt;<span class="text-primary">VibeProvider</span> apiKey=<span class="text-orange-300">"vibe_123"</span>&gt;<br/>
+                                  &lt;<span class="text-primary">HeroSection</span><br/>
+                                    title=<span class="text-orange-300">"Launch Fast"</span><br/>
+                                    cta=<span class="text-blue-300">{&lt;Button variant="primary" /&gt;}</span><br/>
+                                  /&gt;<br/>
+                                &lt;/<span class="text-primary">VibeProvider</span>&gt;<br/>
+                              );<br/>
+                            }
+                         </div>
+<div class="absolute bottom-6 right-6 bg-surface-light rounded-lg shadow-xl p-4 w-48 transform rotate-[-3deg] transition-transform group-hover:rotate-0 group-hover:scale-105 border border-white/10">
+<div class="h-2 w-12 bg-white/10 rounded mb-2"></div>
+<div class="h-8 w-full bg-primary rounded mb-2 flex items-center justify-center text-xs font-bold text-background-dark shadow-sm">Launch Now</div>
+<div class="flex gap-1">
+<div class="h-2 w-full bg-white/5 rounded"></div>
+<div class="h-2 w-1/3 bg-white/5 rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="border-y border-white/5 bg-surface/50 py-10">
+<div class="mx-auto max-w-7xl px-4 text-center">
+<p class="mb-6 text-sm font-semibold text-gray-500 uppercase tracking-widest">Powering next-gen startups</p>
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-8 opacity-40 grayscale transition-all duration-500 hover:grayscale-0 hover:opacity-90">
+<div class="flex items-center gap-2 text-xl font-bold font-display text-white"><span class="material-symbols-outlined text-primary">bolt</span>Bolt.new</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display text-white"><span class="material-symbols-outlined text-primary">diamond</span>Lovable</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display text-white"><span class="material-symbols-outlined text-primary">layers</span>Stack</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display text-white"><span class="material-symbols-outlined text-primary">all_inclusive</span>Infinite</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display text-white"><span class="material-symbols-outlined text-primary">rocket_launch</span>LaunchDay</div>
+</div>
+</div>
+</section>
+<section class="py-20 lg:py-28 bg-background-dark relative" id="demo">
+<div class="absolute inset-0 bg-surface/20 skew-y-3 transform origin-top-left -z-10 h-full w-full"></div>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="mb-12 text-center max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">See it in action</h2>
+<p class="text-lg text-gray-400">Watch how a non-technical founder builds a SaaS landing page in under 3 minutes using Vibe Coding Kit.</p>
+</div>
+<div class="relative mx-auto max-w-4xl aspect-video rounded-xl overflow-hidden shadow-[0_0_50px_rgba(132,204,22,0.15)] bg-black group cursor-pointer border border-white/10">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-80" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaChRRzLCpuSq34WcNTkyTwTJr_hckPkpwAV5PbmRzmWwH6g00eMsWnFS7iaSORXXYY1PrIXtcfJHsLD-xg7xFWLJwMY72c5rvOXUG4Cz9KEaNymzWdB4eOFO5PJcwp_VaaC--3DM1nlLZdNEvNCqLT3mAW7Cn5S11fjtxqRJB5JJ2cNf_Jc8WMfftJu235Q758ypq58ZCocItccEoLp6U2Q7KUP_SQV3XgC7JvBUCzyyKS3DfGEfvzy0aS-wRTAEU03HuIYxce_4");'>
+</div>
+<div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="flex h-20 w-20 items-center justify-center rounded-full bg-primary/90 text-background-dark shadow-[0_0_30px_rgba(132,204,22,0.4)] backdrop-blur-sm transition-transform duration-300 hover:scale-110 hover:bg-primary">
+<span class="material-symbols-outlined text-4xl fill-current">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-card" id="features">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">auto_awesome</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">Cursor AI Ready</h3>
+<p class="text-gray-400">Pre-configured prompts and contexts for Cursor. Just describe what you want, and watch the code appear.</p>
+</div>
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">rocket</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">Zero Config Setup</h3>
+<p class="text-gray-400">Forget Webpack, Babel, or Docker. We handle the boring stuff so you can focus on your product logic.</p>
+</div>
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">credit_card</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">Stripe Integration</h3>
+<p class="text-gray-400">Accept payments immediately. Complete webhooks, checkout sessions, and customer portal setup included.</p>
+</div>
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">SEO Optimized</h3>
+<p class="text-gray-400">Meta tags, sitemaps, and Open Graph images generated automatically for every page you create.</p>
+</div>
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">database</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">Database Included</h3>
+<p class="text-gray-400">Supabase or Firebase integration ready to go. Auth, database, and storage configured in one click.</p>
+</div>
+<div class="group rounded-2xl bg-surface p-8 shadow-lg transition-all hover:bg-surface-light border border-white/5 hover:border-primary/20">
+<div class="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">palette</span>
+</div>
+<h3 class="mb-2 text-xl font-bold text-white">Beautiful UI Kit</h3>
+<p class="text-gray-400">200+ Tailwind CSS components that look great out of the box. Dark mode support included.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 lg:py-28 bg-background-dark" id="comparison">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Why builders choose Vibe</h2>
+<p class="mt-4 text-lg text-gray-400">Stop overpaying for tools that lock you in.</p>
+</div>
+<div class="overflow-x-auto">
+<div class="min-w-[700px] rounded-2xl border border-white/10 bg-surface/50 shadow-xl backdrop-blur-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/10">
+<th class="p-6 text-sm font-semibold text-gray-400 w-1/4">Features</th>
+<th class="p-6 text-lg font-bold text-white bg-primary/10 w-1/4 border-x border-white/10 relative">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary shadow-[0_0_10px_#84CC16]"></div>
+                                Vibe Kit
+                            </th>
+<th class="p-6 text-sm font-semibold text-gray-400 w-1/4">Lovable</th>
+<th class="p-6 text-sm font-semibold text-gray-400 w-1/4">Dev Agency</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5">
+<tr>
+<td class="p-6 text-sm font-medium text-gray-300">Price</td>
+<td class="p-6 text-lg font-bold text-primary bg-primary/5 border-x border-white/10 shadow-[inset_0_0_20px_rgba(132,204,22,0.05)]">$99 One-time</td>
+<td class="p-6 text-sm text-gray-500">$49/month</td>
+<td class="p-6 text-sm text-gray-500">$10,000+</td>
+</tr>
+<tr>
+<td class="p-6 text-sm font-medium text-gray-300">Code Ownership</td>
+<td class="p-6 bg-primary/5 border-x border-white/10">
+<div class="flex items-center gap-2 font-semibold text-white">
+<span class="material-symbols-outlined text-primary">check_circle</span> 100% Yours
+                                </div>
+</td>
+<td class="p-6 text-sm text-gray-500">Platform Locked</td>
+<td class="p-6 text-sm text-gray-500">Yes</td>
+</tr>
+<tr>
+<td class="p-6 text-sm font-medium text-gray-300">Setup Time</td>
+<td class="p-6 bg-primary/5 border-x border-white/10">
+<div class="flex items-center gap-2 font-semibold text-white">
+<span class="material-symbols-outlined text-primary">check_circle</span> 5 Minutes
+                                </div>
+</td>
+<td class="p-6 text-sm text-gray-500">Instant</td>
+<td class="p-6 text-sm text-gray-500">4-8 Weeks</td>
+</tr>
+<tr>
+<td class="p-6 text-sm font-medium text-gray-300">Recurring Fees</td>
+<td class="p-6 bg-primary/5 border-x border-white/10">
+<div class="flex items-center gap-2 font-semibold text-white">
+<span class="material-symbols-outlined text-primary">check_circle</span> None
+                                </div>
+</td>
+<td class="p-6 text-sm text-gray-500">Yes, forever</td>
+<td class="p-6 text-sm text-gray-500">Maintenance fees</td>
+</tr>
+<tr>
+<td class="p-6 text-sm font-medium text-gray-300">AI Integration</td>
+<td class="p-6 bg-primary/5 border-x border-white/10">
+<div class="flex items-center gap-2 font-semibold text-white">
+<span class="material-symbols-outlined text-primary">check_circle</span> Native Cursor
+                                </div>
+</td>
+<td class="p-6 text-sm text-gray-500">Proprietary</td>
+<td class="p-6 text-sm text-gray-500">None</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-surface/30 border-y border-white/5" id="pricing">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-center max-w-5xl mx-auto rounded-3xl bg-surface-light border border-white/10 p-8 lg:p-12 shadow-2xl overflow-hidden relative">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative z-10 text-white">
+<div class="inline-block bg-primary/20 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4 border border-primary/20">Limited Time Offer</div>
+<h2 class="text-3xl font-bold mb-4">Launch Your Startup</h2>
+<p class="text-gray-300 mb-8 text-lg">Get lifetime access to the Vibe Coding Starter Kit. Price increases to $299 soon.</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3 text-gray-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Full Next.js 14 Boilerplate</span>
+</li>
+<li class="flex items-center gap-3 text-gray-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Stripe &amp; Authentication pre-built</span>
+</li>
+<li class="flex items-center gap-3 text-gray-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Database schema &amp; UI Components</span>
+</li>
+<li class="flex items-center gap-3 text-gray-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Lifetime Updates</span>
+</li>
+</ul>
+<div class="flex items-center gap-2 text-sm text-gray-400">
+<span class="material-symbols-outlined text-sm">lock</span>
+                    Secure payment via Stripe
+                </div>
+</div>
+<div class="relative z-10 bg-background-dark border border-white/10 rounded-2xl p-8 flex flex-col items-center text-center shadow-xl">
+<div class="absolute -top-4 bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-[0_0_10px_rgba(132,204,22,0.5)]">
+                    Best Value
+                </div>
+<h3 class="text-gray-400 text-sm font-semibold uppercase tracking-wide mb-2">Lifetime License</h3>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-5xl font-black text-white">$99</span>
+<span class="text-xl text-gray-600 line-through decoration-red-500">$299</span>
+</div>
+<button class="w-full bg-primary hover:bg-primary-hover text-background-dark font-bold text-lg py-4 px-6 rounded-xl transition-all hover:scale-[1.02] shadow-[0_0_20px_rgba(132,204,22,0.3)] mb-4">
+                    Get Instant Access
+                </button>
+<p class="text-xs text-gray-500">30-day money-back guarantee. No questions asked.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-dark">
+<div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl font-bold text-center text-white mb-12">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group rounded-lg bg-surface border border-white/5 p-6 [&amp;_summary::-webkit-details-marker]:hidden open:bg-surface-light">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-white">
+<h3 class="font-medium">Do I need to know how to code?</h3>
+<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-gray-400">expand_more</span>
+</summary>
+<p class="mt-4 leading-relaxed text-gray-400">
+                    Not really! While basic knowledge helps, the kit is designed to work with Cursor AI. You simply describe what you want in plain English, and the AI writes the code using our pre-configured patterns.
+                </p>
+</details>
+<details class="group rounded-lg bg-surface border border-white/5 p-6 [&amp;_summary::-webkit-details-marker]:hidden open:bg-surface-light">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-white">
+<h3 class="font-medium">Can I use this for client projects?</h3>
+<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-gray-400">expand_more</span>
+</summary>
+<p class="mt-4 leading-relaxed text-gray-400">
+                    Absolutely. Once you buy the kit, you have a commercial license to build unlimited projects for yourself or your clients. There are no recurring fees.
+                </p>
+</details>
+<details class="group rounded-lg bg-surface border border-white/5 p-6 [&amp;_summary::-webkit-details-marker]:hidden open:bg-surface-light">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-white">
+<h3 class="font-medium">What stack does it use?</h3>
+<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-gray-400">expand_more</span>
+</summary>
+<p class="mt-4 leading-relaxed text-gray-400">
+                    It uses the modern "T3-ish" stack: Next.js 14 (App Router), Tailwind CSS, TypeScript, Supabase (or Postgres), and Stripe. It's the industry standard for 2024.
+                </p>
+</details>
+</div>
+</div>
+</section>
+<footer class="bg-surface pt-16 pb-8 border-t border-white/10">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5 mb-12">
+<div class="col-span-2 lg:col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<div class="flex h-6 w-6 items-center justify-center rounded bg-primary text-background-dark">
+<span class="material-symbols-outlined text-sm font-bold">terminal</span>
+</div>
+<span class="text-base font-bold text-white">Vibe Coding</span>
+</div>
+<p class="text-sm text-gray-400 max-w-xs mb-6">
+                    Empowering non-technical founders to build profitable software businesses without the headache.
+                </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+<path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+</svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">GitHub</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Product</h3>
+<ul class="space-y-3">
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Features</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Pricing</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Showcase</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Changelog</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Resources</h3>
+<ul class="space-y-3">
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Documentation</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Affiliates</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Community</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Legal</h3>
+<ul class="space-y-3">
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Privacy</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">Terms</a></li>
+<li><a class="text-sm text-gray-400 hover:text-primary transition-colors" href="#">License</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-500">© 2024 Vibe Coding. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="flex h-2 w-2 rounded-full bg-primary shadow-[0_0_5px_#84CC16]"></span>
+<span class="text-xs text-gray-400">All systems operational</span>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

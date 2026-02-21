@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vibe Coding Starter Kit Style Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#84CC16", 
+              "primary-hover": "#65a30d",
+              "background-light": "#f7f8f6",
+              "background-dark": "#090d0a", 
+              "surface-dark": "#141a15", 
+              "neutral-dark": "#1C2B21",
+              "accent-success": "#22C55E",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "mono": ["JetBrains Mono", "monospace"],
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem", 
+              "lg": "0.5rem", 
+              "xl": "0.75rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>.color-swatch-pattern {
+            background-image: radial-gradient(#00000010 1px, transparent 1px);
+            background-size: 10px 10px;
+        }::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090d0a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1C2B21; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #84CC16; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-neutral-dark dark:text-gray-200 font-display antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-white/5 px-6 lg:px-40 py-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary flex items-center justify-center bg-neutral-dark rounded-lg ring-1 ring-white/10">
+<span class="material-symbols-outlined text-[20px] text-primary">code_blocks</span>
+</div>
+<h2 class="text-neutral-dark dark:text-white text-lg font-bold leading-tight tracking-tight">Vibe Coding <span class="text-primary">Kit</span></h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 hidden md:flex items-center">
+<div class="flex items-center gap-9">
+<a class="text-neutral-dark dark:text-gray-400 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Overview</a>
+<a class="text-neutral-dark dark:text-gray-400 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Foundations</a>
+<a class="text-neutral-dark dark:text-white text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Components</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-neutral-dark text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-hover hover:scale-105 transition-all">
+<span>Download Kit</span>
+</button>
+</div>
+<button class="md:hidden text-neutral-dark dark:text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-1 flex flex-col items-center w-full px-6 lg:px-40 py-12">
+<div class="w-full max-w-[1000px] flex flex-col gap-16">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 border-b border-gray-200 dark:border-white/5 pb-12">
+<div class="flex flex-col gap-5 max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Dark Mode System v1.0</span>
+</div>
+<h1 class="text-neutral-dark dark:text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em]">
+                    Design System
+                </h1>
+<p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed font-medium">
+                    The comprehensive dark-themed guide to the Vibe Coding Starter Kit visual language. Use these foundations to build consistent, trustworthy, and conversion-focused interfaces.
+                </p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-5 bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/10 text-neutral-dark dark:text-white text-sm font-semibold shadow-sm hover:bg-gray-50 dark:hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span class="truncate">Assets</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg h-10 px-5 bg-primary text-neutral-dark text-sm font-bold shadow-lg shadow-primary/10 hover:bg-primary-hover transition-all">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="truncate">Copy CSS</span>
+</button>
+</div>
+</div>
+<section class="flex flex-col gap-8">
+<div class="flex items-center gap-3">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">palette</span>
+</div>
+<h2 class="text-neutral-dark dark:text-white text-2xl font-bold tracking-tight">Brand Colors</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+<div class="group flex flex-col gap-4 p-4 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm hover:shadow-md hover:border-primary/30 transition-all duration-300">
+<div class="h-32 w-full rounded-lg bg-[#84CC16] relative flex items-center justify-center shadow-inner group-hover:scale-[1.02] transition-transform duration-300 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent"></div>
+<span class="relative bg-white/90 px-2 py-1 rounded text-[10px] font-mono font-bold text-neutral-dark opacity-0 group-hover:opacity-100 transition-opacity cursor-default">var(--primary)</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<p class="text-neutral-dark dark:text-white text-base font-bold">Vibe Green</p>
+<button class="text-gray-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-[16px]">content_copy</span></button>
+</div>
+<p class="text-gray-500 font-mono text-xs mb-3 tracking-wide">#84CC16</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-snug">Primary brand color. Used for CTAs, active states, and highlights.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 p-4 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm hover:shadow-md hover:border-green-500/30 transition-all duration-300">
+<div class="h-32 w-full rounded-lg bg-[#22C55E] relative flex items-center justify-center shadow-inner group-hover:scale-[1.02] transition-transform duration-300 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent"></div>
+<span class="relative bg-white/90 px-2 py-1 rounded text-[10px] font-mono font-bold text-neutral-dark opacity-0 group-hover:opacity-100 transition-opacity cursor-default">#22C55E</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<p class="text-neutral-dark dark:text-white text-base font-bold">Success</p>
+<button class="text-gray-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-[16px]">content_copy</span></button>
+</div>
+<p class="text-gray-500 font-mono text-xs mb-3 tracking-wide">#22C55E</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-snug">Indicates success, completed actions, or positive trends.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 p-4 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm hover:shadow-md hover:border-white/10 transition-all duration-300">
+<div class="h-32 w-full rounded-lg bg-[#1C2B21] relative flex items-center justify-center shadow-inner group-hover:scale-[1.02] transition-transform duration-300 border border-white/5">
+<span class="bg-white/90 px-2 py-1 rounded text-[10px] font-mono font-bold text-neutral-dark opacity-0 group-hover:opacity-100 transition-opacity cursor-default">#1C2B21</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<p class="text-neutral-dark dark:text-white text-base font-bold">Midnight</p>
+<button class="text-gray-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-[16px]">content_copy</span></button>
+</div>
+<p class="text-gray-500 font-mono text-xs mb-3 tracking-wide">#1C2B21</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-snug">Brand neutral. Used for heavy contrast elements and dark themes.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4 p-4 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm hover:shadow-md hover:border-orange-400/30 transition-all duration-300">
+<div class="h-32 w-full rounded-lg bg-orange-400 relative flex items-center justify-center shadow-inner group-hover:scale-[1.02] transition-transform duration-300 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent"></div>
+<span class="relative bg-white/90 px-2 py-1 rounded text-[10px] font-mono font-bold text-neutral-dark opacity-0 group-hover:opacity-100 transition-opacity cursor-default">bg-orange-400</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<p class="text-neutral-dark dark:text-white text-base font-bold">Attention</p>
+<button class="text-gray-400 hover:text-primary transition-colors"><span class="material-symbols-outlined text-[16px]">content_copy</span></button>
+</div>
+<p class="text-gray-500 font-mono text-xs mb-3 tracking-wide">#FB923C</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-snug">Used for alerts, warnings, or pending states.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-8">
+<div class="flex items-center gap-3">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">text_fields</span>
+</div>
+<h2 class="text-neutral-dark dark:text-white text-2xl font-bold tracking-tight">Typography</h2>
+</div>
+<div class="w-full bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 overflow-hidden shadow-sm">
+<div class="grid grid-cols-12 border-b border-gray-200 dark:border-white/5 bg-gray-50 dark:bg-white/[0.02] text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
+<div class="col-span-3 p-5">Token</div>
+<div class="col-span-3 p-5">Specs</div>
+<div class="col-span-6 p-5">Example</div>
+</div>
+<div class="grid grid-cols-12 border-b border-gray-200 dark:border-white/5 items-center hover:bg-gray-50 dark:hover:bg-white/[0.02] transition-colors">
+<div class="col-span-3 p-5 text-sm font-mono text-primary font-medium">Heading 1</div>
+<div class="col-span-3 p-5 text-sm text-gray-500 dark:text-gray-400">Inter Black / 48px</div>
+<div class="col-span-6 p-5">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em] text-neutral-dark dark:text-white">Build faster.</p>
+</div>
+</div>
+<div class="grid grid-cols-12 border-b border-gray-200 dark:border-white/5 items-center hover:bg-gray-50 dark:hover:bg-white/[0.02] transition-colors">
+<div class="col-span-3 p-5 text-sm font-mono text-primary font-medium">Heading 2</div>
+<div class="col-span-3 p-5 text-sm text-gray-500 dark:text-gray-400">Inter Bold / 28px</div>
+<div class="col-span-6 p-5">
+<p class="text-[28px] font-bold leading-tight tracking-tight text-neutral-dark dark:text-white">The modern stack.</p>
+</div>
+</div>
+<div class="grid grid-cols-12 border-b border-gray-200 dark:border-white/5 items-center hover:bg-gray-50 dark:hover:bg-white/[0.02] transition-colors">
+<div class="col-span-3 p-5 text-sm font-mono text-primary font-medium">Heading 3</div>
+<div class="col-span-3 p-5 text-sm text-gray-500 dark:text-gray-400">Inter Bold / 18px</div>
+<div class="col-span-6 p-5">
+<p class="text-lg font-bold leading-tight text-neutral-dark dark:text-white">Component features</p>
+</div>
+</div>
+<div class="grid grid-cols-12 border-b border-gray-200 dark:border-white/5 items-center hover:bg-gray-50 dark:hover:bg-white/[0.02] transition-colors">
+<div class="col-span-3 p-5 text-sm font-mono text-primary font-medium">Body Regular</div>
+<div class="col-span-3 p-5 text-sm text-gray-500 dark:text-gray-400">Inter Regular / 16px</div>
+<div class="col-span-6 p-5">
+<p class="text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                            Vibe Coding Starter Kit provides a robust set of defaults for technical and non-technical founders.
+                        </p>
+</div>
+</div>
+<div class="grid grid-cols-12 items-center hover:bg-gray-50 dark:hover:bg-white/[0.02] transition-colors">
+<div class="col-span-3 p-5 text-sm font-mono text-primary font-medium">Monospace</div>
+<div class="col-span-3 p-5 text-sm text-gray-500 dark:text-gray-400">JetBrains Mono / 14px</div>
+<div class="col-span-6 p-5">
+<p class="text-sm font-mono text-primary bg-primary/10 dark:bg-primary/5 border border-primary/20 px-3 py-1.5 rounded w-fit">
+                            npm install @vibe/kit
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-8">
+<div class="flex items-center gap-3">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">widgets</span>
+</div>
+<h2 class="text-neutral-dark dark:text-white text-2xl font-bold tracking-tight">Interface Components</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="flex flex-col gap-8 p-8 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm">
+<div class="flex justify-between items-center border-b border-gray-100 dark:border-white/5 pb-4">
+<h3 class="font-bold text-neutral-dark dark:text-white flex items-center gap-2">
+                             Buttons
+                        </h3>
+<span class="text-xs font-mono text-gray-400 bg-gray-100 dark:bg-white/5 px-2 py-1 rounded">.btn-primary</span>
+</div>
+<div class="flex flex-wrap gap-4 items-center">
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-primary text-neutral-dark text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-hover focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark transition-all transform hover:-translate-y-0.5">
+                            Primary Action
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-neutral-dark dark:text-white text-sm font-bold shadow-sm hover:bg-gray-50 dark:hover:bg-white/10 transition-all transform hover:-translate-y-0.5">
+                            Secondary
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-transparent text-gray-600 dark:text-gray-400 text-sm font-bold hover:text-neutral-dark dark:hover:text-white hover:bg-gray-100 dark:hover:bg-white/5 transition-all">
+                            Ghost
+                        </button>
+</div>
+<div class="flex flex-wrap gap-4 items-center">
+<button class="flex items-center gap-2 justify-center rounded-lg h-10 px-6 bg-neutral-dark text-white text-sm font-bold shadow-md hover:bg-neutral-dark/90 hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+<span class="material-symbols-outlined text-[18px]">rocket_launch</span>
+<span>Launch</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-gray-100 dark:bg-white/5 text-gray-400 dark:text-gray-600 text-sm font-bold cursor-not-allowed border border-transparent dark:border-white/5" disabled="">
+                            Disabled
+                        </button>
+</div>
+</div>
+<div class="flex flex-col gap-8 p-8 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm">
+<div class="flex justify-between items-center border-b border-gray-100 dark:border-white/5 pb-4">
+<h3 class="font-bold text-neutral-dark dark:text-white">Form Inputs</h3>
+<span class="text-xs font-mono text-gray-400 bg-gray-100 dark:bg-white/5 px-2 py-1 rounded">focus:ring-primary</span>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wide">Email Address</label>
+<div class="relative group">
+<input class="w-full h-11 pl-4 pr-10 rounded-lg border border-gray-200 dark:border-white/10 bg-gray-50 dark:bg-white/[0.03] text-sm text-neutral-dark dark:text-white placeholder:text-gray-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="name@company.com" type="email"/>
+<div class="absolute inset-y-0 right-3 flex items-center pointer-events-none text-gray-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-8 pt-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="relative flex items-center justify-center size-5 rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-white/5 group-hover:border-primary transition-colors">
+<input checked="" class="peer appearance-none absolute inset-0 w-full h-full cursor-pointer opacity-0" type="checkbox"/>
+<span class="material-symbols-outlined text-neutral-dark text-[16px] opacity-0 peer-checked:opacity-100 z-10 pointer-events-none font-bold">check</span>
+<div class="absolute inset-0 bg-primary opacity-0 peer-checked:opacity-100 rounded transition-opacity"></div>
+</div>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-primary transition-colors">Remember me</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="relative inline-flex h-6 w-11 items-center rounded-full bg-primary transition-colors">
+<span class="inline-block size-4 transform translate-x-6 rounded-full bg-neutral-dark transition shadow-sm"></span>
+</div>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300 group-hover:text-primary transition-colors">Notifications</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full p-8 bg-white dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-white/5 shadow-sm flex flex-col gap-4">
+<div class="flex justify-between items-center border-b border-gray-100 dark:border-white/5 pb-4">
+<h3 class="font-bold text-neutral-dark dark:text-white">Status Badges</h3>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-primary/10 text-primary border border-primary/20">
+<span class="size-1.5 rounded-full bg-primary animate-pulse"></span>
+                        Live Now
+                    </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-50 text-green-700 dark:bg-green-500/10 dark:text-green-400 border border-green-200 dark:border-green-500/20">
+                        Success
+                    </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600 dark:bg-white/5 dark:text-gray-400 border border-gray-200 dark:border-white/10">
+                        Draft
+                    </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-orange-50 text-orange-700 dark:bg-orange-500/10 dark:text-orange-400 border border-orange-200 dark:border-orange-500/20">
+                        Beta
+                    </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-400 border border-red-200 dark:border-red-500/20">
+                        Error
+                    </span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="w-full border-t border-gray-200 dark:border-white/5 py-10 bg-background-light dark:bg-background-dark mt-auto">
+<div class="px-6 lg:px-40 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-gray-500 dark:text-gray-400">
+<div class="flex flex-col md:flex-row items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">code_blocks</span>
+<p>© 2024 Vibe Coding Starter Kit. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Documentation</a>
+<a class="hover:text-primary transition-colors" href="#">Support</a>
+<a class="hover:text-primary transition-colors" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+
+</body></html>

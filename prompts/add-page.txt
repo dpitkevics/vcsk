@@ -1,0 +1,14 @@
+I need a new page for: [DESCRIBE PURPOSE]
+
+This page should:
+- [WHAT SHOULD IT DISPLAY?]
+- [WHAT ACTIONS CAN USERS TAKE?]
+
+Before building, tell me:
+1. What data this page needs
+2. What components you'll use
+3. Any questions about the user flow
+
+Follow mobile-first design.
+Use our existing UI components.
+

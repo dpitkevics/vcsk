@@ -1,0 +1,14 @@
+I need a form for: [DESCRIBE PURPOSE - e.g., "collecting user feedback"]
+
+The form should collect:
+- [FIELD 1]
+- [FIELD 2]
+- [FIELD 3]
+
+Questions to answer first:
+1. Are all fields required?
+2. Where should the form data be sent/saved?
+3. What message should users see after submitting?
+
+Please use our existing form components with proper validation.
+
